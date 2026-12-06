@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:38:37.650Z",
+  "generatedAt": "2026-12-06T11:30:52.532Z",
   "endpoint": "https://snarc-proxy.onrender.com/query",
   "files": [
     {
@@ -75,7 +75,7 @@
     {
       "datasetKey": "collectionsPlaces",
       "langPref": "cy",
-      "count": 10711
+      "count": 10713
     },
     {
       "datasetKey": "events",
