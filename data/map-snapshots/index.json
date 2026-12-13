@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:30:52.532Z",
+  "generatedAt": "2026-12-13T17:08:26.618Z",
   "endpoint": "https://snarc-proxy.onrender.com/query",
   "files": [
     {
@@ -25,7 +25,7 @@
     {
       "datasetKey": "peoplePlaces",
       "langPref": "en",
-      "count": 22597
+      "count": 22599
     },
     {
       "datasetKey": "images",
@@ -65,7 +65,7 @@
     {
       "datasetKey": "peoplePlaces",
       "langPref": "cy",
-      "count": 22597
+      "count": 22599
     },
     {
       "datasetKey": "images",
@@ -75,7 +75,7 @@
     {
       "datasetKey": "collectionsPlaces",
       "langPref": "cy",
-      "count": 10713
+      "count": 10711
     },
     {
       "datasetKey": "events",
